@@ -51,7 +51,7 @@ func main() {
 
 	var record_id int
 	for _, d := range domains {
-		if d.Name == "foundry" {
+		if d.Name == cfg.SubDomain {
 			record_id = d.ID
 		}
 	}
